@@ -1,0 +1,16 @@
+{
+  "canvas": {
+    "width": 1254,
+    "height": 1254
+  },
+  "left_overlay": {
+    "file": "left-selling-overlay.png",
+    "x": 28,
+    "y": 57
+  },
+  "bottom_overlay": {
+    "file": "bottom-benefit-overlay.png",
+    "x": 5,
+    "y": 1008
+  }
+}
